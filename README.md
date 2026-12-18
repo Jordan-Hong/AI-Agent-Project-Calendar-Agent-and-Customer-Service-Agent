@@ -1,6 +1,6 @@
 Step 1: 複製專案與安裝基礎依賴
 --------------------------
-git clone <你的GitHub儲存庫網址>
+git clone <GitHub儲存庫網址>
 
 cd refund_calendar_agents
 
@@ -52,7 +52,7 @@ python calendar_agent.py
 ------
 #### 🤖 核心代理人功能簡介
 
-****1. 日曆管理專家 (Calendar Agent)**
+**1. 日曆管理專家 (Calendar Agent)**
 專門負責管理與查詢 Google Calendar 的互動式助理。採用**讀寫分離的雙層工具架構**來平衡執行效率與操作精準度：
 * **唯讀任務 (Fast Read)**：針對查詢今日行程、列出所有日曆等輕量化查詢，系統會直接透過 Python Subprocess 呼叫本地 `workspace-cli` 進行快取讀取，免去 MCP 的來回開銷。
 * **增刪改任務 (Full CRUD)**：針對排定會議、更新時間或刪除行程等複雜寫入操作，則調用功能完整的 MCP 工具庫處理。
